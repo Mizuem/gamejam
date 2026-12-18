@@ -1,0 +1,5356 @@
+fileFormatVersion: 2
+guid: 017146138a6e79c4c8c2768ba813bd56
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1520779455150592840
+    second: level1_hint_mirror_0
+  - first:
+      213: 1914152505606082241
+    second: level1_hint_mirror_1
+  - first:
+      213: 1307717707229141991
+    second: level1_hint_mirror_2
+  - first:
+      213: 3852249467964651636
+    second: level1_hint_mirror_3
+  - first:
+      213: 4046457041626640826
+    second: level1_hint_mirror_4
+  - first:
+      213: -9181978513546434241
+    second: level1_hint_mirror_5
+  - first:
+      213: 1123795032755740901
+    second: level1_hint_mirror_6
+  - first:
+      213: -4678553992095966599
+    second: level1_hint_mirror_7
+  - first:
+      213: 7490231270387543385
+    second: level1_hint_mirror_8
+  - first:
+      213: -3990572473596306620
+    second: level1_hint_mirror_9
+  - first:
+      213: -5290468110235705370
+    second: level1_hint_mirror_10
+  - first:
+      213: 1546481887232141391
+    second: level1_hint_mirror_11
+  - first:
+      213: 2735832940686716059
+    second: level1_hint_mirror_12
+  - first:
+      213: 5016344816704215966
+    second: level1_hint_mirror_13
+  - first:
+      213: 8200582218405837072
+    second: level1_hint_mirror_14
+  - first:
+      213: -7336025882453995424
+    second: level1_hint_mirror_15
+  - first:
+      213: 6511692597219237707
+    second: level1_hint_mirror_16
+  - first:
+      213: -5674810728338646497
+    second: level1_hint_mirror_17
+  - first:
+      213: 2858980189783766948
+    second: level1_hint_mirror_18
+  - first:
+      213: 2106520716586279257
+    second: level1_hint_mirror_19
+  - first:
+      213: 6736342685991442642
+    second: level1_hint_mirror_20
+  - first:
+      213: 4605716070337405886
+    second: level1_hint_mirror_21
+  - first:
+      213: -8377408037272655198
+    second: level1_hint_mirror_22
+  - first:
+      213: 484436021197648177
+    second: level1_hint_mirror_23
+  - first:
+      213: 1582136777482916316
+    second: level1_hint_mirror_24
+  - first:
+      213: -2981870082719287024
+    second: level1_hint_mirror_25
+  - first:
+      213: -1127263754455049778
+    second: level1_hint_mirror_26
+  - first:
+      213: 9064950649360140509
+    second: level1_hint_mirror_27
+  - first:
+      213: -937787441803069238
+    second: level1_hint_mirror_28
+  - first:
+      213: -2354280343528523181
+    second: level1_hint_mirror_29
+  - first:
+      213: 1944916658950286283
+    second: level1_hint_mirror_30
+  - first:
+      213: -7384436958749616809
+    second: level1_hint_mirror_31
+  - first:
+      213: 6454591225829834701
+    second: level1_hint_mirror_32
+  - first:
+      213: -5170280530138123040
+    second: level1_hint_mirror_33
+  - first:
+      213: 7016305879284410023
+    second: level1_hint_mirror_34
+  - first:
+      213: 7862332070872156603
+    second: level1_hint_mirror_35
+  - first:
+      213: 8688133230975109569
+    second: level1_hint_mirror_36
+  - first:
+      213: -5755885833871457336
+    second: level1_hint_mirror_37
+  - first:
+      213: -2970761055660900831
+    second: level1_hint_mirror_38
+  - first:
+      213: -9159366973573085448
+    second: level1_hint_mirror_39
+  - first:
+      213: -8710600566436654818
+    second: level1_hint_mirror_40
+  - first:
+      213: 2503961323899150624
+    second: level1_hint_mirror_41
+  - first:
+      213: 6122201614546529795
+    second: level1_hint_mirror_42
+  - first:
+      213: -1729248122917645472
+    second: level1_hint_mirror_43
+  - first:
+      213: -3237950864749635480
+    second: level1_hint_mirror_44
+  - first:
+      213: -158246374900336277
+    second: level1_hint_mirror_45
+  - first:
+      213: 3290282248309775187
+    second: level1_hint_mirror_46
+  - first:
+      213: -3848090773231674967
+    second: level1_hint_mirror_47
+  - first:
+      213: 757007995987208311
+    second: level1_hint_mirror_48
+  - first:
+      213: -536175917196699655
+    second: level1_hint_mirror_49
+  - first:
+      213: -1208960116173690147
+    second: level1_hint_mirror_50
+  - first:
+      213: -4005154106584926271
+    second: level1_hint_mirror_51
+  - first:
+      213: -6575526992372886613
+    second: level1_hint_mirror_52
+  - first:
+      213: -3009260649564880551
+    second: level1_hint_mirror_53
+  - first:
+      213: -2762884019772097656
+    second: level1_hint_mirror_54
+  - first:
+      213: -7437327563007628968
+    second: level1_hint_mirror_55
+  - first:
+      213: 2800345580795389096
+    second: level1_hint_mirror_56
+  - first:
+      213: -1446731249186824222
+    second: level1_hint_mirror_57
+  - first:
+      213: 5496310728197564881
+    second: level1_hint_mirror_58
+  - first:
+      213: 6760044619075820960
+    second: level1_hint_mirror_59
+  - first:
+      213: 1254724832392440375
+    second: level1_hint_mirror_60
+  - first:
+      213: 517767713724632991
+    second: level1_hint_mirror_61
+  - first:
+      213: -7590728728063265460
+    second: level1_hint_mirror_62
+  - first:
+      213: -3084144895566085400
+    second: level1_hint_mirror_63
+  - first:
+      213: 1812535642332927297
+    second: level1_hint_mirror_64
+  - first:
+      213: -7771222089555920119
+    second: level1_hint_mirror_65
+  - first:
+      213: -2758559948937654611
+    second: level1_hint_mirror_66
+  - first:
+      213: -2127259057604919355
+    second: level1_hint_mirror_67
+  - first:
+      213: 3195762708725622564
+    second: level1_hint_mirror_68
+  - first:
+      213: -5101040704327906126
+    second: level1_hint_mirror_69
+  - first:
+      213: 4932648122603623563
+    second: level1_hint_mirror_70
+  - first:
+      213: -1994270188829498869
+    second: level1_hint_mirror_71
+  - first:
+      213: -5336021977697632493
+    second: level1_hint_mirror_72
+  - first:
+      213: 7353447424247582625
+    second: level1_hint_mirror_73
+  - first:
+      213: 1155980352574645160
+    second: level1_hint_mirror_74
+  - first:
+      213: 7998389316871173861
+    second: level1_hint_mirror_75
+  - first:
+      213: -5547352084211412157
+    second: level1_hint_mirror_76
+  - first:
+      213: 1691479461024385377
+    second: level1_hint_mirror_77
+  - first:
+      213: 495619442403586256
+    second: level1_hint_mirror_78
+  - first:
+      213: -7471469078660365183
+    second: level1_hint_mirror_79
+  - first:
+      213: 412084917577612696
+    second: level1_hint_mirror_80
+  - first:
+      213: -6324046307696437006
+    second: level1_hint_mirror_81
+  - first:
+      213: 6427602437322462759
+    second: level1_hint_mirror_82
+  - first:
+      213: 3692994668892688009
+    second: level1_hint_mirror_83
+  - first:
+      213: -4555877436639017599
+    second: level1_hint_mirror_84
+  - first:
+      213: -4503927477056274523
+    second: level1_hint_mirror_85
+  - first:
+      213: -2544056742879426742
+    second: level1_hint_mirror_86
+  - first:
+      213: -2883271182930415015
+    second: level1_hint_mirror_87
+  - first:
+      213: -4025587850342427726
+    second: level1_hint_mirror_88
+  - first:
+      213: -2065153527799708615
+    second: level1_hint_mirror_89
+  - first:
+      213: 6145058024288555891
+    second: level1_hint_mirror_90
+  - first:
+      213: 3259810639884189575
+    second: level1_hint_mirror_91
+  - first:
+      213: -3198479949216996586
+    second: level1_hint_mirror_92
+  - first:
+      213: -1437591672131899954
+    second: level1_hint_mirror_93
+  - first:
+      213: -29363493914658816
+    second: level1_hint_mirror_94
+  - first:
+      213: -3767584172133199157
+    second: level1_hint_mirror_95
+  - first:
+      213: -667167533014177598
+    second: level1_hint_mirror_96
+  - first:
+      213: 2133415723249718468
+    second: level1_hint_mirror_97
+  - first:
+      213: -4194853117160383883
+    second: level1_hint_mirror_98
+  - first:
+      213: -2826901403021859088
+    second: level1_hint_mirror_99
+  - first:
+      213: 3390629886039280826
+    second: level1_hint_mirror_100
+  - first:
+      213: 1202365825390694090
+    second: level1_hint_mirror_101
+  - first:
+      213: -6896007015496990946
+    second: level1_hint_mirror_102
+  - first:
+      213: -5108358780678668913
+    second: level1_hint_mirror_103
+  - first:
+      213: 7455568251113277885
+    second: level1_hint_mirror_104
+  - first:
+      213: -5406436472448201077
+    second: level1_hint_mirror_105
+  - first:
+      213: 6931389446985502442
+    second: level1_hint_mirror_106
+  - first:
+      213: -1334560928469612227
+    second: level1_hint_mirror_107
+  - first:
+      213: -3577057019577798138
+    second: level1_hint_mirror_108
+  - first:
+      213: -2095924626681512668
+    second: level1_hint_mirror_109
+  - first:
+      213: 800194475984020790
+    second: level1_hint_mirror_110
+  - first:
+      213: -4291221361591140260
+    second: level1_hint_mirror_111
+  - first:
+      213: -5049219758102075032
+    second: level1_hint_mirror_112
+  - first:
+      213: 6811296615941204478
+    second: level1_hint_mirror_113
+  - first:
+      213: -559422498091872453
+    second: level1_hint_mirror_114
+  - first:
+      213: -3355871247883343730
+    second: level1_hint_mirror_115
+  - first:
+      213: 7601976713621505351
+    second: level1_hint_mirror_116
+  - first:
+      213: -5117463868135145571
+    second: level1_hint_mirror_117
+  - first:
+      213: -3112970540763450667
+    second: level1_hint_mirror_118
+  - first:
+      213: 6654914080770101282
+    second: level1_hint_mirror_119
+  - first:
+      213: 6017598127821104733
+    second: level1_hint_mirror_120
+  - first:
+      213: -8877193253216401773
+    second: level1_hint_mirror_121
+  - first:
+      213: 3031784273714588410
+    second: level1_hint_mirror_122
+  - first:
+      213: 7361536820293572454
+    second: level1_hint_mirror_123
+  - first:
+      213: -4403684466315739751
+    second: level1_hint_mirror_124
+  - first:
+      213: -8491920626458788438
+    second: level1_hint_mirror_125
+  - first:
+      213: -1100276242365874325
+    second: level1_hint_mirror_126
+  - first:
+      213: 1846780885871014659
+    second: level1_hint_mirror_127
+  - first:
+      213: -1248874223792827864
+    second: level1_hint_mirror_128
+  - first:
+      213: 8477560793514542638
+    second: level1_hint_mirror_129
+  - first:
+      213: 190478869037540042
+    second: level1_hint_mirror_130
+  - first:
+      213: -6499117756254091026
+    second: level1_hint_mirror_131
+  - first:
+      213: 825041347156202293
+    second: level1_hint_mirror_132
+  - first:
+      213: -8923959135699217443
+    second: level1_hint_mirror_133
+  - first:
+      213: -8063180684869387152
+    second: level1_hint_mirror_134
+  - first:
+      213: 5745782939416378083
+    second: level1_hint_mirror_135
+  - first:
+      213: 8521685287526120261
+    second: level1_hint_mirror_136
+  - first:
+      213: -4250144955250019859
+    second: level1_hint_mirror_137
+  - first:
+      213: -9000010761237617060
+    second: level1_hint_mirror_138
+  - first:
+      213: 6567230755361446707
+    second: level1_hint_mirror_139
+  - first:
+      213: 8073860472271425193
+    second: level1_hint_mirror_140
+  - first:
+      213: 8476751673393726934
+    second: level1_hint_mirror_141
+  - first:
+      213: -696036329455505518
+    second: level1_hint_mirror_142
+  - first:
+      213: -74264621049523452
+    second: level1_hint_mirror_143
+  - first:
+      213: 4330854249939177437
+    second: level1_hint_mirror_144
+  - first:
+      213: -7627638769366163074
+    second: level1_hint_mirror_145
+  - first:
+      213: -4413830792087862727
+    second: level1_hint_mirror_146
+  - first:
+      213: -8560957963641450197
+    second: level1_hint_mirror_147
+  - first:
+      213: -7664882063441388402
+    second: level1_hint_mirror_148
+  - first:
+      213: -3463985954413409962
+    second: level1_hint_mirror_149
+  - first:
+      213: -3528111199037379868
+    second: level1_hint_mirror_150
+  - first:
+      213: -7325685845560074476
+    second: level1_hint_mirror_151
+  - first:
+      213: 1511800183704456853
+    second: level1_hint_mirror_152
+  - first:
+      213: 3194746953154409627
+    second: level1_hint_mirror_153
+  - first:
+      213: -2796044862233768259
+    second: level1_hint_mirror_154
+  - first:
+      213: 5713794645935588984
+    second: level1_hint_mirror_155
+  - first:
+      213: -7136076167783873636
+    second: level1_hint_mirror_156
+  - first:
+      213: 6250613005250637236
+    second: level1_hint_mirror_157
+  - first:
+      213: 7661155493501427680
+    second: level1_hint_mirror_158
+  - first:
+      213: 5048619464398546880
+    second: level1_hint_mirror_159
+  - first:
+      213: -5372914121662421117
+    second: level1_hint_mirror_160
+  - first:
+      213: -4231244289381501110
+    second: level1_hint_mirror_161
+  - first:
+      213: 209192888290219006
+    second: level1_hint_mirror_162
+  - first:
+      213: 1762648201181200538
+    second: level1_hint_mirror_163
+  - first:
+      213: 2871893705995314781
+    second: level1_hint_mirror_164
+  - first:
+      213: -5093819131913607628
+    second: level1_hint_mirror_165
+  - first:
+      213: -2890820859984033510
+    second: level1_hint_mirror_166
+  - first:
+      213: 3029133616673726273
+    second: level1_hint_mirror_167
+  - first:
+      213: -1865487420412327884
+    second: level1_hint_mirror_168
+  - first:
+      213: 4731526222839110597
+    second: level1_hint_mirror_169
+  - first:
+      213: -3765790942045204920
+    second: level1_hint_mirror_170
+  - first:
+      213: 3969786474175146623
+    second: level1_hint_mirror_171
+  - first:
+      213: 6302279786155662117
+    second: level1_hint_mirror_172
+  - first:
+      213: 6409359696630869564
+    second: level1_hint_mirror_173
+  - first:
+      213: -2100290851298042654
+    second: level1_hint_mirror_174
+  - first:
+      213: 174654089866252863
+    second: level1_hint_mirror_175
+  - first:
+      213: 6747015774983921500
+    second: level1_hint_mirror_176
+  - first:
+      213: 8545772292949449174
+    second: level1_hint_mirror_177
+  - first:
+      213: 3374307469533973938
+    second: level1_hint_mirror_178
+  - first:
+      213: -6309546903368248299
+    second: level1_hint_mirror_179
+  - first:
+      213: -7453400411478812414
+    second: level1_hint_mirror_180
+  - first:
+      213: -219170851979686665
+    second: level1_hint_mirror_181
+  - first:
+      213: -7757382655199943897
+    second: level1_hint_mirror_182
+  - first:
+      213: -1857191656566090397
+    second: level1_hint_mirror_183
+  - first:
+      213: -8564544660171222369
+    second: level1_hint_mirror_184
+  - first:
+      213: -1003239474138626573
+    second: level1_hint_mirror_185
+  - first:
+      213: 4334404314234379232
+    second: level1_hint_mirror_186
+  - first:
+      213: -7758485576522319598
+    second: level1_hint_mirror_187
+  - first:
+      213: -1248383739182133830
+    second: level1_hint_mirror_188
+  - first:
+      213: 5828607756956421049
+    second: level1_hint_mirror_189
+  - first:
+      213: 3919327249126660779
+    second: level1_hint_mirror_190
+  - first:
+      213: 7897095215699935949
+    second: level1_hint_mirror_191
+  - first:
+      213: 3503571711798269506
+    second: level1_hint_mirror_192
+  - first:
+      213: -7833601589407287659
+    second: level1_hint_mirror_193
+  - first:
+      213: 1049114063329886570
+    second: level1_hint_mirror_194
+  - first:
+      213: 7045492565565888239
+    second: level1_hint_mirror_195
+  - first:
+      213: 2848702023451001365
+    second: level1_hint_mirror_196
+  - first:
+      213: 9196258738244731731
+    second: level1_hint_mirror_197
+  - first:
+      213: 1786703905500418683
+    second: level1_hint_mirror_198
+  - first:
+      213: 7870695940849615799
+    second: level1_hint_mirror_199
+  - first:
+      213: 5363301509543788671
+    second: level1_hint_mirror_200
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: level1_hint_mirror_0
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1056
+        width: 57
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc690a942b15eae0800000000000000
+      internalID: -1520779455150592840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_1
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 1083
+        width: 49
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce039eef8f609a10800000000000000
+      internalID: 1914152505606082241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_2
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1082
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb91ed7352f52210800000000000000
+      internalID: 1307717707229141991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_3
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1083
+        width: 40
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47878342b70f57530800000000000000
+      internalID: 3852249467964651636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_4
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 1081
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1b8058d37e72830800000000000000
+      internalID: 4046457041626640826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_5
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1046
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39abcca03f039080800000000000000
+      internalID: -9181978513546434241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_6
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 1038
+        width: 38
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e021cfc0a5889f00800000000000000
+      internalID: 1123795032755740901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_7
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 1082
+        width: 58
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a52a6aeef621fb0800000000000000
+      internalID: -4678553992095966599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_8
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1082
+        width: 49
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95de8fcc7a5a2f760800000000000000
+      internalID: 7490231270387543385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_9
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1035
+        width: 46
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b17dc6a73ae98c0800000000000000
+      internalID: -3990572473596306620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_10
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 1054
+        width: 56
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef5ed9a84b7496b0800000000000000
+      internalID: -5290468110235705370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_11
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1082
+        width: 45
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f482c043515367510800000000000000
+      internalID: 1546481887232141391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_12
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1009
+        width: 38
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ca1728091a7f520800000000000000
+      internalID: 2735832940686716059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_13
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 997
+        width: 10
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bd6867803ad9540800000000000000
+      internalID: 5016344816704215966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_14
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1010
+        width: 11
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019f67f34125ec170800000000000000
+      internalID: 8200582218405837072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_15
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 1000
+        width: 10
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060124de353313a90800000000000000
+      internalID: -7336025882453995424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_16
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1000
+        width: 10
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f1bcfaaed2e5a50800000000000000
+      internalID: 6511692597219237707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_17
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1011
+        width: 12
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a9cc185b50f31b0800000000000000
+      internalID: -5674810728338646497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_18
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 954
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7b0f7c5532da720800000000000000
+      internalID: 2858980189783766948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_19
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 970
+        width: 11
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95160205e6ddb3d10800000000000000
+      internalID: 2106520716586279257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_20
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 955
+        width: 56
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d812d37bfb4c7d50800000000000000
+      internalID: 6736342685991442642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_21
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 967
+        width: 10
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3e4c42d5acaef30800000000000000
+      internalID: 4605716070337405886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_22
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 941
+        width: 10
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa6cd786c77dbb80800000000000000
+      internalID: -8377408037272655198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_23
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 964
+        width: 10
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131b3ef9eff09b600800000000000000
+      internalID: 484436021197648177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_24
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 954
+        width: 50
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd153ff3401e4f510800000000000000
+      internalID: 1582136777482916316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_25
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 954
+        width: 39
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019f62955f44e96d0800000000000000
+      internalID: -2981870082719287024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_26
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 954
+        width: 57
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9988b76972b50f0800000000000000
+      internalID: -1127263754455049778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_27
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 955
+        width: 56
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8ce81669c2dcd70800000000000000
+      internalID: 9064950649360140509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_28
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 954
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac871805a4f4cf2f0800000000000000
+      internalID: -937787441803069238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_29
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 953
+        width: 37
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a3c46408ae35fd0800000000000000
+      internalID: -2354280343528523181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_30
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 954
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcba87e856bbdfa10800000000000000
+      internalID: 1944916658950286283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_31
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 954
+        width: 39
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755967fd5b5358990800000000000000
+      internalID: -7384436958749616809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_32
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 929
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfb0f1a580539950800000000000000
+      internalID: 6454591225829834701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_33
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 909
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4bffb40497f38b0800000000000000
+      internalID: -5170280530138123040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_34
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 879
+        width: 10
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a66b32f50dee5160800000000000000
+      internalID: 7016305879284410023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_35
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 859
+        width: 57
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb90f7eac5d9c1d60800000000000000
+      internalID: 7862332070872156603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_36
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 892
+        width: 33
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9c9815423729870800000000000000
+      internalID: 8688133230975109569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_37
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 891
+        width: 51
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c38360845cfe10b0800000000000000
+      internalID: -5755885833871457336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_38
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 890
+        width: 55
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e74c44f8cb5c6d0800000000000000
+      internalID: -2970761055660900831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_39
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 890
+        width: 55
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f64bb4144463e080800000000000000
+      internalID: -9159366973573085448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_40
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 889
+        width: 58
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e111a318feabd1780800000000000000
+      internalID: -8710600566436654818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_41
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 891
+        width: 45
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021635abe8bdfb220800000000000000
+      internalID: 2503961323899150624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_42
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 889
+        width: 59
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e6e5e7eed66f450800000000000000
+      internalID: 6122201614546529795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_43
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 843
+        width: 20
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0639bf08ef97008e0800000000000000
+      internalID: -1729248122917645472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_44
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 863
+        width: 42
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868dd6a08dc7013d0800000000000000
+      internalID: -3237950864749635480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_45
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 890
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69721da2cbcdcdf0800000000000000
+      internalID: -158246374900336277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_46
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 855
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b174da54e69ad20800000000000000
+      internalID: 3290282248309775187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_47
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 854
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9511e64d5d89ac0800000000000000
+      internalID: -3848090773231674967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_48
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 790
+        width: 43
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778a2f4f2ce618a00800000000000000
+      internalID: 757007995987208311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_49
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 890
+        width: 61
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f71f5618de1f88f0800000000000000
+      internalID: -536175917196699655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_50
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 889
+        width: 35
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda2adffd29e83fe0800000000000000
+      internalID: -1208960116173690147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_51
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 891
+        width: 38
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7fe4e6f85da68c0800000000000000
+      internalID: -4005154106584926271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_52
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 890
+        width: 38
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba31f900a090fb4a0800000000000000
+      internalID: -6575526992372886613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_53
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 854
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951cf1a0265fc36d0800000000000000
+      internalID: -3009260649564880551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_54
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 860
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b71e55f9348a9d0800000000000000
+      internalID: -2762884019772097656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_55
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 893
+        width: 41
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85965b07cfd49c890800000000000000
+      internalID: -7437327563007628968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_56
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 842
+        width: 39
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4e4a70873dcd620800000000000000
+      internalID: 2800345580795389096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_57
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 803
+        width: 11
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef13ce089d2cebe0800000000000000
+      internalID: -1446731249186824222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_58
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 778
+        width: 10
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d962619c71d64c40800000000000000
+      internalID: 5496310728197564881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_59
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 823
+        width: 11
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad1ec9c3c080dd50800000000000000
+      internalID: 6760044619075820960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_60
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 792
+        width: 11
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aec95569da96110800000000000000
+      internalID: 1254724832392440375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_61
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 831
+        width: 10
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f09bc0efa7f2700800000000000000
+      internalID: 517767713724632991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_62
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 795
+        width: 11
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45bf61707058a690800000000000000
+      internalID: -7590728728063265460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_63
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 787
+        width: 11
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e203f7de8ae235d0800000000000000
+      internalID: -3084144895566085400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_64
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 792
+        width: 10
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1451dff309b672910800000000000000
+      internalID: 1812535642332927297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_65
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 804
+        width: 10
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bb959eea2172490800000000000000
+      internalID: -7771222089555920119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_66
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 777
+        width: 10
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae83f78750a7b9d0800000000000000
+      internalID: -2758559948937654611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_67
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 763
+        width: 40
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cff93668257a72e0800000000000000
+      internalID: -2127259057604919355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_68
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 763
+        width: 52
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427e7007041a95c20800000000000000
+      internalID: 3195762708725622564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_69
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 762
+        width: 39
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc0ab181867539b0800000000000000
+      internalID: -5101040704327906126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_70
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 763
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8459cd4559447440800000000000000
+      internalID: 4932648122603623563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_71
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 764
+        width: 48
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02aaa054dde254e0800000000000000
+      internalID: -1994270188829498869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_72
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 762
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fb7a16844a2f5b0800000000000000
+      internalID: -5336021977697632493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_73
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 763
+        width: 51
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afc9ccd871bc0660800000000000000
+      internalID: 7353447424247582625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_74
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 763
+        width: 42
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3ea8a810eda0010800000000000000
+      internalID: 1155980352574645160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_75
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 761
+        width: 44
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6b267d4bcfffe60800000000000000
+      internalID: 7998389316871173861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_76
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 762
+        width: 38
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3435e88aba8d303b0800000000000000
+      internalID: -5547352084211412157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_77
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 764
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1694a33ab97597710800000000000000
+      internalID: 1691479461024385377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_78
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 762
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d03e38c14bc0e600800000000000000
+      internalID: 495619442403586256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_79
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 762
+        width: 46
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18442206572005890800000000000000
+      internalID: -7471469078660365183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_80
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 763
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d72899c0508b500800000000000000
+      internalID: 412084917577612696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_81
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 747
+        width: 10
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f812aea3697c38a0800000000000000
+      internalID: -6324046307696437006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_82
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 730
+        width: 10
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7265a02ac5e633950800000000000000
+      internalID: 6427602437322462759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_83
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 732
+        width: 10
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e82c4c517204330800000000000000
+      internalID: 3692994668892688009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_84
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 735
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1850ae40c9546c0c0800000000000000
+      internalID: -4555877436639017599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_85
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 763
+        width: 55
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af70fb82d5de71c0800000000000000
+      internalID: -4503927477056274523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_86
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 762
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a470c301fd1b1bcd0800000000000000
+      internalID: -2544056742879426742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_87
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 764
+        width: 56
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952ff46a2209cf7d0800000000000000
+      internalID: -2883271182930415015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_88
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 745
+        width: 11
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b31638bd2d3228c0800000000000000
+      internalID: -4025587850342427726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_89
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 744
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9348ad0eec91753e0800000000000000
+      internalID: -2065153527799708615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_90
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 714
+        width: 11
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37312e517b1a74550800000000000000
+      internalID: 6145058024288555891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_91
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 668
+        width: 8
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ff559718c2d3d20800000000000000
+      internalID: 3259810639884189575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_92
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 679
+        width: 10
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61326b5be67bc93d0800000000000000
+      internalID: -3198479949216996586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_93
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 679
+        width: 11
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecda48aadf5ac0ce0800000000000000
+      internalID: -1437591672131899954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_94
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 699
+        width: 10
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0083adfce0ea79ff0800000000000000
+      internalID: -29363493914658816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_95
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 701
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2dd9e282ad6bbc0800000000000000
+      internalID: -3767584172133199157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_96
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 654
+        width: 37
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8240dd9aebdb6f0800000000000000
+      internalID: -667167533014177598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_97
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 697
+        width: 44
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c458860c4a6b9d10800000000000000
+      internalID: 2133415723249718468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_98
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 698
+        width: 46
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a17b2b053e8c5c0800000000000000
+      internalID: -4194853117160383883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_99
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 699
+        width: 52
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f624d9c624d4c8d0800000000000000
+      internalID: -2826901403021859088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_100
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 659
+        width: 10
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abcc132caefed0f20800000000000000
+      internalID: 3390629886039280826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_101
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 656
+        width: 32
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace4b780959afa010800000000000000
+      internalID: 1202365825390694090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_102
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 698
+        width: 61
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f33b0f7267c40a0800000000000000
+      internalID: -6896007015496990946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_103
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 699
+        width: 60
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d766411c67b19b0800000000000000
+      internalID: -5108358780678668913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_104
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 657
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db98946b2df777760800000000000000
+      internalID: 7455568251113277885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_105
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 659
+        width: 12
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e420f3caa78f4b0800000000000000
+      internalID: -5406436472448201077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_106
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 654
+        width: 10
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee467b5afd313060800000000000000
+      internalID: 6931389446985502442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_107
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 660
+        width: 11
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39047708efaa7de0800000000000000
+      internalID: -1334560928469612227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_108
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 614
+        width: 11
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6027fbeb79dbb5ec0800000000000000
+      internalID: -3577057019577798138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_109
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 620
+        width: 12
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42db7ae18a7c9e2e0800000000000000
+      internalID: -2095924626681512668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_110
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 601
+        width: 12
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635e144e2acda1b00800000000000000
+      internalID: 800194475984020790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_111
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 615
+        width: 10
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50cac158e48274c0800000000000000
+      internalID: -4291221361591140260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_112
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 611
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8692175c1619de9b0800000000000000
+      internalID: -5049219758102075032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_113
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 635
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9eef43f26968e50800000000000000
+      internalID: 6811296615941204478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_114
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 633
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f4fd1b3388c38f0800000000000000
+      internalID: -559422498091872453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_115
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 641
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8867f551ec8d61d0800000000000000
+      internalID: -3355871247883343730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_116
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 604
+        width: 11
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74583364b85af7960800000000000000
+      internalID: 7601976713621505351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_117
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 625
+        width: 7
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f78e4b9bd1bf8b0800000000000000
+      internalID: -5117463868135145571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_118
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 571
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2f98159c18cc4d0800000000000000
+      internalID: -3112970540763450667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_119
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 564
+        width: 10
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2201c03e8110b5c50800000000000000
+      internalID: 6654914080770101282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_120
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 569
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5625d95d9dc28350800000000000000
+      internalID: 6017598127821104733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_121
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 578
+        width: 7
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396ca8305cfddc480800000000000000
+      internalID: -8877193253216401773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_122
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 571
+        width: 12
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afaaf5edbbf031a20800000000000000
+      internalID: 3031784273714588410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_123
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 592
+        width: 13
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6679e862cbe692660800000000000000
+      internalID: 7361536820293572454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_124
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 568
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d38524f48f2e2c0800000000000000
+      internalID: -4403684466315739751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_125
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 583
+        width: 10
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad7c1fae23a62a80800000000000000
+      internalID: -8491920626458788438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_126
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 532
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ffafa46980bb0f0800000000000000
+      internalID: -1100276242365874325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_127
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 503
+        width: 11
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303b2585e6511a910800000000000000
+      internalID: 1846780885871014659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_128
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 529
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822dfa1a28b1baee0800000000000000
+      internalID: -1248874223792827864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_129
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 527
+        width: 10
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26863b20a856a570800000000000000
+      internalID: 8477560793514542638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_130
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 534
+        width: 10
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2633ea587b4a200800000000000000
+      internalID: 190478869037540042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_131
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 540
+        width: 10
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee88a01a5de7ec5a0800000000000000
+      internalID: -6499117756254091026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_132
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 508
+        width: 11
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5335146ebb2237b00800000000000000
+      internalID: 825041347156202293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_133
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 528
+        width: 11
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3db8e727ab72480800000000000000
+      internalID: -8923959135699217443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_134
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 501
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cb19e33e3d91090800000000000000
+      internalID: -8063180684869387152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_135
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 488
+        width: 11
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eab964142f1dbf40800000000000000
+      internalID: 5745782939416378083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_136
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 487
+        width: 11
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bbaa28e9b134670800000000000000
+      internalID: 8521685287526120261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_137
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 505
+        width: 45
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de177627ea37405c0800000000000000
+      internalID: -4250144955250019859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_138
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 506
+        width: 60
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c562db195e9891380800000000000000
+      internalID: -9000010761237617060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_139
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 507
+        width: 49
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bd65bc39d732b50800000000000000
+      internalID: 6567230755361446707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_140
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 506
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae4ec7825d1c0070800000000000000
+      internalID: 8073860472271425193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_141
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 489
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5c4d53cb873a570800000000000000
+      internalID: 8476751673393726934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_142
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 450
+        width: 11
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fa90865ae2756f0800000000000000
+      internalID: -696036329455505518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_143
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 414
+        width: 11
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403d6fa78b828fef0800000000000000
+      internalID: -74264621049523452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_144
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 460
+        width: 10
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf8d959ef84a1c30800000000000000
+      internalID: 4330854249939177437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_145
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 423
+        width: 10
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71aee4c3fe252690800000000000000
+      internalID: -7627638769366163074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_146
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 433
+        width: 10
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9320ce2b74ceeb2c0800000000000000
+      internalID: -4413830792087862727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_147
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 440
+        width: 12
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b219918071e513980800000000000000
+      internalID: -8560957963641450197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_148
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 431
+        width: 11
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c1053af5ed0a590800000000000000
+      internalID: -7664882063441388402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_149
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 400
+        width: 10
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6590f30a0237defc0800000000000000
+      internalID: -3463985954413409962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_150
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 369
+        width: 10
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eaac45ae81a90fc0800000000000000
+      internalID: -3528111199037379868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_151
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 389
+        width: 11
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fd84f598fe55a90800000000000000
+      internalID: -7325685845560074476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_152
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 386
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e0319d14efaf410800000000000000
+      internalID: 1511800183704456853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_153
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 391
+        width: 11
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94b70a6d65065c20800000000000000
+      internalID: 3194746953154409627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_154
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 395
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe008a03047239d0800000000000000
+      internalID: -2796044862233768259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_155
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 343
+        width: 11
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876058e15f97b4f40800000000000000
+      internalID: 5713794645935588984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_156
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 329
+        width: 10
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c938c11b88097fc90800000000000000
+      internalID: -7136076167783873636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_157
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 379
+        width: 33
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bda66e3963aeb650800000000000000
+      internalID: 6250613005250637236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_158
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 378
+        width: 31
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef5f2fa454e15a60800000000000000
+      internalID: 7661155493501427680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_159
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 353
+        width: 11
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7299577ac401640800000000000000
+      internalID: 5048619464398546880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_160
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 341
+        width: 12
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387a1a1c2139f65b0800000000000000
+      internalID: -5372914121662421117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_161
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 329
+        width: 11
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47f385acb99745c0800000000000000
+      internalID: -4231244289381501110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_162
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 288
+        width: 10
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef39314d2d337e200800000000000000
+      internalID: 209192888290219006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_163
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 315
+        width: 11
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a900367333f267810800000000000000
+      internalID: 1762648201181200538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_164
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 284
+        width: 11
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56e7821c140bd720800000000000000
+      internalID: 2871893705995314781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_165
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 296
+        width: 11
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436633cdc7e1f49b0800000000000000
+      internalID: -5093819131913607628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_166
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 284
+        width: 12
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19cc5b7ebdb1e7d0800000000000000
+      internalID: -2890820859984033510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_167
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 277
+        width: 10
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f180fa9f4a90a20800000000000000
+      internalID: 3029133616673726273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_168
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 233
+        width: 11
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4380d5d23157c16e0800000000000000
+      internalID: -1865487420412327884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_169
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 223
+        width: 12
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb55cde702c9a140800000000000000
+      internalID: 4731526222839110597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_170
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 258
+        width: 10
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e030917193dbbc0800000000000000
+      internalID: -3765790942045204920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_171
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 253
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a2c53f3c3871730800000000000000
+      internalID: 3969786474175146623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_172
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 213
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bdee81312367750800000000000000
+      internalID: 6302279786155662117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_173
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 251
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e63639fae92f850800000000000000
+      internalID: 6409359696630869564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_174
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 252
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec906b39944ad2e0800000000000000
+      internalID: -2100290851298042654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_175
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 243
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f321c0928fe7c6200800000000000000
+      internalID: 174654089866252863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_176
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 178
+        width: 11
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f9fd1a91732ad50800000000000000
+      internalID: 6747015774983921500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_177
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 186
+        width: 53
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d990ac7f9ea89670800000000000000
+      internalID: 8545772292949449174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_178
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 194
+        width: 11
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd058404c2f3de20800000000000000
+      internalID: 3374307469533973938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_179
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 187
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514d113558cff68a0800000000000000
+      internalID: -6309546903368248299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_180
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 205
+        width: 11
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2091e09c0d3309890800000000000000
+      internalID: -7453400411478812414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_181
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 181
+        width: 11
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc81a6754955fcf0800000000000000
+      internalID: -219170851979686665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_182
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 160
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723e702539d385490800000000000000
+      internalID: -7757382655199943897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_183
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 185
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3651f86370ee936e0800000000000000
+      internalID: -1857191656566090397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_184
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 186
+        width: 41
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92968b2200a42980800000000000000
+      internalID: -8564544660171222369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_185
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 188
+        width: 36
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5415f7307c312f0800000000000000
+      internalID: -1003239474138626573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_186
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 164
+        width: 10
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb5cd652c5e62c30800000000000000
+      internalID: 4334404314234379232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_187
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 108
+        width: 10
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21935607972545490800000000000000
+      internalID: -7758485576522319598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_188
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 106
+        width: 7
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdccaa7a99dcaee0800000000000000
+      internalID: -1248383739182133830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_189
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 128
+        width: 12
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb4978afdf53e050800000000000000
+      internalID: 5828607756956421049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_190
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 149
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa14ba1e5f346630800000000000000
+      internalID: 3919327249126660779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_191
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 73
+        width: 11
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc24b31124e189d60800000000000000
+      internalID: 7897095215699935949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_192
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 116
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246d7deb8ef2f9030800000000000000
+      internalID: 3503571711798269506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_193
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 67
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596717fcbd4794390800000000000000
+      internalID: -7833601589407287659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_194
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 59
+        width: 56
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6105a1aea33f8e00800000000000000
+      internalID: 1049114063329886570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_195
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 58
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6d536e82e96c160800000000000000
+      internalID: 7045492565565888239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_196
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 59
+        width: 63
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512cbb2b56f988720800000000000000
+      internalID: 2848702023451001365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_197
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 58
+        width: 44
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353c8ab399caf9f70800000000000000
+      internalID: 9196258738244731731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_198
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 57
+        width: 51
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72d7265cb5abc810800000000000000
+      internalID: 1786703905500418683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_199
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 59
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b34379e1445a3d60800000000000000
+      internalID: 7870695940849615799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_hint_mirror_200
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 58
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f708ca39e464e6a40800000000000000
+      internalID: 5363301509543788671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      level1_hint_mirror_0: -1520779455150592840
+      level1_hint_mirror_1: 1914152505606082241
+      level1_hint_mirror_10: -5290468110235705370
+      level1_hint_mirror_100: 3390629886039280826
+      level1_hint_mirror_101: 1202365825390694090
+      level1_hint_mirror_102: -6896007015496990946
+      level1_hint_mirror_103: -5108358780678668913
+      level1_hint_mirror_104: 7455568251113277885
+      level1_hint_mirror_105: -5406436472448201077
+      level1_hint_mirror_106: 6931389446985502442
+      level1_hint_mirror_107: -1334560928469612227
+      level1_hint_mirror_108: -3577057019577798138
+      level1_hint_mirror_109: -2095924626681512668
+      level1_hint_mirror_11: 1546481887232141391
+      level1_hint_mirror_110: 800194475984020790
+      level1_hint_mirror_111: -4291221361591140260
+      level1_hint_mirror_112: -5049219758102075032
+      level1_hint_mirror_113: 6811296615941204478
+      level1_hint_mirror_114: -559422498091872453
+      level1_hint_mirror_115: -3355871247883343730
+      level1_hint_mirror_116: 7601976713621505351
+      level1_hint_mirror_117: -5117463868135145571
+      level1_hint_mirror_118: -3112970540763450667
+      level1_hint_mirror_119: 6654914080770101282
+      level1_hint_mirror_12: 2735832940686716059
+      level1_hint_mirror_120: 6017598127821104733
+      level1_hint_mirror_121: -8877193253216401773
+      level1_hint_mirror_122: 3031784273714588410
+      level1_hint_mirror_123: 7361536820293572454
+      level1_hint_mirror_124: -4403684466315739751
+      level1_hint_mirror_125: -8491920626458788438
+      level1_hint_mirror_126: -1100276242365874325
+      level1_hint_mirror_127: 1846780885871014659
+      level1_hint_mirror_128: -1248874223792827864
+      level1_hint_mirror_129: 8477560793514542638
+      level1_hint_mirror_13: 5016344816704215966
+      level1_hint_mirror_130: 190478869037540042
+      level1_hint_mirror_131: -6499117756254091026
+      level1_hint_mirror_132: 825041347156202293
+      level1_hint_mirror_133: -8923959135699217443
+      level1_hint_mirror_134: -8063180684869387152
+      level1_hint_mirror_135: 5745782939416378083
+      level1_hint_mirror_136: 8521685287526120261
+      level1_hint_mirror_137: -4250144955250019859
+      level1_hint_mirror_138: -9000010761237617060
+      level1_hint_mirror_139: 6567230755361446707
+      level1_hint_mirror_14: 8200582218405837072
+      level1_hint_mirror_140: 8073860472271425193
+      level1_hint_mirror_141: 8476751673393726934
+      level1_hint_mirror_142: -696036329455505518
+      level1_hint_mirror_143: -74264621049523452
+      level1_hint_mirror_144: 4330854249939177437
+      level1_hint_mirror_145: -7627638769366163074
+      level1_hint_mirror_146: -4413830792087862727
+      level1_hint_mirror_147: -8560957963641450197
+      level1_hint_mirror_148: -7664882063441388402
+      level1_hint_mirror_149: -3463985954413409962
+      level1_hint_mirror_15: -7336025882453995424
+      level1_hint_mirror_150: -3528111199037379868
+      level1_hint_mirror_151: -7325685845560074476
+      level1_hint_mirror_152: 1511800183704456853
+      level1_hint_mirror_153: 3194746953154409627
+      level1_hint_mirror_154: -2796044862233768259
+      level1_hint_mirror_155: 5713794645935588984
+      level1_hint_mirror_156: -7136076167783873636
+      level1_hint_mirror_157: 6250613005250637236
+      level1_hint_mirror_158: 7661155493501427680
+      level1_hint_mirror_159: 5048619464398546880
+      level1_hint_mirror_16: 6511692597219237707
+      level1_hint_mirror_160: -5372914121662421117
+      level1_hint_mirror_161: -4231244289381501110
+      level1_hint_mirror_162: 209192888290219006
+      level1_hint_mirror_163: 1762648201181200538
+      level1_hint_mirror_164: 2871893705995314781
+      level1_hint_mirror_165: -5093819131913607628
+      level1_hint_mirror_166: -2890820859984033510
+      level1_hint_mirror_167: 3029133616673726273
+      level1_hint_mirror_168: -1865487420412327884
+      level1_hint_mirror_169: 4731526222839110597
+      level1_hint_mirror_17: -5674810728338646497
+      level1_hint_mirror_170: -3765790942045204920
+      level1_hint_mirror_171: 3969786474175146623
+      level1_hint_mirror_172: 6302279786155662117
+      level1_hint_mirror_173: 6409359696630869564
+      level1_hint_mirror_174: -2100290851298042654
+      level1_hint_mirror_175: 174654089866252863
+      level1_hint_mirror_176: 6747015774983921500
+      level1_hint_mirror_177: 8545772292949449174
+      level1_hint_mirror_178: 3374307469533973938
+      level1_hint_mirror_179: -6309546903368248299
+      level1_hint_mirror_18: 2858980189783766948
+      level1_hint_mirror_180: -7453400411478812414
+      level1_hint_mirror_181: -219170851979686665
+      level1_hint_mirror_182: -7757382655199943897
+      level1_hint_mirror_183: -1857191656566090397
+      level1_hint_mirror_184: -8564544660171222369
+      level1_hint_mirror_185: -1003239474138626573
+      level1_hint_mirror_186: 4334404314234379232
+      level1_hint_mirror_187: -7758485576522319598
+      level1_hint_mirror_188: -1248383739182133830
+      level1_hint_mirror_189: 5828607756956421049
+      level1_hint_mirror_19: 2106520716586279257
+      level1_hint_mirror_190: 3919327249126660779
+      level1_hint_mirror_191: 7897095215699935949
+      level1_hint_mirror_192: 3503571711798269506
+      level1_hint_mirror_193: -7833601589407287659
+      level1_hint_mirror_194: 1049114063329886570
+      level1_hint_mirror_195: 7045492565565888239
+      level1_hint_mirror_196: 2848702023451001365
+      level1_hint_mirror_197: 9196258738244731731
+      level1_hint_mirror_198: 1786703905500418683
+      level1_hint_mirror_199: 7870695940849615799
+      level1_hint_mirror_2: 1307717707229141991
+      level1_hint_mirror_20: 6736342685991442642
+      level1_hint_mirror_200: 5363301509543788671
+      level1_hint_mirror_21: 4605716070337405886
+      level1_hint_mirror_22: -8377408037272655198
+      level1_hint_mirror_23: 484436021197648177
+      level1_hint_mirror_24: 1582136777482916316
+      level1_hint_mirror_25: -2981870082719287024
+      level1_hint_mirror_26: -1127263754455049778
+      level1_hint_mirror_27: 9064950649360140509
+      level1_hint_mirror_28: -937787441803069238
+      level1_hint_mirror_29: -2354280343528523181
+      level1_hint_mirror_3: 3852249467964651636
+      level1_hint_mirror_30: 1944916658950286283
+      level1_hint_mirror_31: -7384436958749616809
+      level1_hint_mirror_32: 6454591225829834701
+      level1_hint_mirror_33: -5170280530138123040
+      level1_hint_mirror_34: 7016305879284410023
+      level1_hint_mirror_35: 7862332070872156603
+      level1_hint_mirror_36: 8688133230975109569
+      level1_hint_mirror_37: -5755885833871457336
+      level1_hint_mirror_38: -2970761055660900831
+      level1_hint_mirror_39: -9159366973573085448
+      level1_hint_mirror_4: 4046457041626640826
+      level1_hint_mirror_40: -8710600566436654818
+      level1_hint_mirror_41: 2503961323899150624
+      level1_hint_mirror_42: 6122201614546529795
+      level1_hint_mirror_43: -1729248122917645472
+      level1_hint_mirror_44: -3237950864749635480
+      level1_hint_mirror_45: -158246374900336277
+      level1_hint_mirror_46: 3290282248309775187
+      level1_hint_mirror_47: -3848090773231674967
+      level1_hint_mirror_48: 757007995987208311
+      level1_hint_mirror_49: -536175917196699655
+      level1_hint_mirror_5: -9181978513546434241
+      level1_hint_mirror_50: -1208960116173690147
+      level1_hint_mirror_51: -4005154106584926271
+      level1_hint_mirror_52: -6575526992372886613
+      level1_hint_mirror_53: -3009260649564880551
+      level1_hint_mirror_54: -2762884019772097656
+      level1_hint_mirror_55: -7437327563007628968
+      level1_hint_mirror_56: 2800345580795389096
+      level1_hint_mirror_57: -1446731249186824222
+      level1_hint_mirror_58: 5496310728197564881
+      level1_hint_mirror_59: 6760044619075820960
+      level1_hint_mirror_6: 1123795032755740901
+      level1_hint_mirror_60: 1254724832392440375
+      level1_hint_mirror_61: 517767713724632991
+      level1_hint_mirror_62: -7590728728063265460
+      level1_hint_mirror_63: -3084144895566085400
+      level1_hint_mirror_64: 1812535642332927297
+      level1_hint_mirror_65: -7771222089555920119
+      level1_hint_mirror_66: -2758559948937654611
+      level1_hint_mirror_67: -2127259057604919355
+      level1_hint_mirror_68: 3195762708725622564
+      level1_hint_mirror_69: -5101040704327906126
+      level1_hint_mirror_7: -4678553992095966599
+      level1_hint_mirror_70: 4932648122603623563
+      level1_hint_mirror_71: -1994270188829498869
+      level1_hint_mirror_72: -5336021977697632493
+      level1_hint_mirror_73: 7353447424247582625
+      level1_hint_mirror_74: 1155980352574645160
+      level1_hint_mirror_75: 7998389316871173861
+      level1_hint_mirror_76: -5547352084211412157
+      level1_hint_mirror_77: 1691479461024385377
+      level1_hint_mirror_78: 495619442403586256
+      level1_hint_mirror_79: -7471469078660365183
+      level1_hint_mirror_8: 7490231270387543385
+      level1_hint_mirror_80: 412084917577612696
+      level1_hint_mirror_81: -6324046307696437006
+      level1_hint_mirror_82: 6427602437322462759
+      level1_hint_mirror_83: 3692994668892688009
+      level1_hint_mirror_84: -4555877436639017599
+      level1_hint_mirror_85: -4503927477056274523
+      level1_hint_mirror_86: -2544056742879426742
+      level1_hint_mirror_87: -2883271182930415015
+      level1_hint_mirror_88: -4025587850342427726
+      level1_hint_mirror_89: -2065153527799708615
+      level1_hint_mirror_9: -3990572473596306620
+      level1_hint_mirror_90: 6145058024288555891
+      level1_hint_mirror_91: 3259810639884189575
+      level1_hint_mirror_92: -3198479949216996586
+      level1_hint_mirror_93: -1437591672131899954
+      level1_hint_mirror_94: -29363493914658816
+      level1_hint_mirror_95: -3767584172133199157
+      level1_hint_mirror_96: -667167533014177598
+      level1_hint_mirror_97: 2133415723249718468
+      level1_hint_mirror_98: -4194853117160383883
+      level1_hint_mirror_99: -2826901403021859088
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

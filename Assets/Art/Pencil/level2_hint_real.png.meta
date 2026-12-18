@@ -1,0 +1,3536 @@
+fileFormatVersion: 2
+guid: 01bceb9d78adad241914a772df7c0d7c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7465997246391725191
+    second: level2_hint_real_0
+  - first:
+      213: -5645977289436920549
+    second: level2_hint_real_1
+  - first:
+      213: -3729403714635259560
+    second: level2_hint_real_2
+  - first:
+      213: -2517928013852414002
+    second: level2_hint_real_3
+  - first:
+      213: 8600405828798651314
+    second: level2_hint_real_4
+  - first:
+      213: 2942297606640565293
+    second: level2_hint_real_5
+  - first:
+      213: -2128148446594814971
+    second: level2_hint_real_6
+  - first:
+      213: 4940825438101843974
+    second: level2_hint_real_7
+  - first:
+      213: 7559232061570516580
+    second: level2_hint_real_8
+  - first:
+      213: 6065588071420670729
+    second: level2_hint_real_9
+  - first:
+      213: -6283545348906662575
+    second: level2_hint_real_10
+  - first:
+      213: 7261516397168053612
+    second: level2_hint_real_11
+  - first:
+      213: 7380808459524420302
+    second: level2_hint_real_12
+  - first:
+      213: 1566185167741322863
+    second: level2_hint_real_13
+  - first:
+      213: 2434649291877578872
+    second: level2_hint_real_14
+  - first:
+      213: 7795756603856594721
+    second: level2_hint_real_15
+  - first:
+      213: -8773864413514935198
+    second: level2_hint_real_16
+  - first:
+      213: -7833987287126424094
+    second: level2_hint_real_17
+  - first:
+      213: -4278071026246145689
+    second: level2_hint_real_18
+  - first:
+      213: 6585673162073227660
+    second: level2_hint_real_19
+  - first:
+      213: 862228853707519879
+    second: level2_hint_real_20
+  - first:
+      213: 4184098203255171243
+    second: level2_hint_real_21
+  - first:
+      213: -1271281995536302851
+    second: level2_hint_real_22
+  - first:
+      213: 3475266010058694237
+    second: level2_hint_real_23
+  - first:
+      213: 7031928531264646567
+    second: level2_hint_real_24
+  - first:
+      213: 1640684422067275481
+    second: level2_hint_real_25
+  - first:
+      213: -5810405963013268365
+    second: level2_hint_real_26
+  - first:
+      213: -7326915063038024220
+    second: level2_hint_real_27
+  - first:
+      213: -7652382975506962039
+    second: level2_hint_real_28
+  - first:
+      213: -2574639805274625227
+    second: level2_hint_real_29
+  - first:
+      213: 6807602973224225186
+    second: level2_hint_real_30
+  - first:
+      213: -5576467447642586203
+    second: level2_hint_real_31
+  - first:
+      213: -8488112953425581989
+    second: level2_hint_real_32
+  - first:
+      213: -8440453005665595359
+    second: level2_hint_real_33
+  - first:
+      213: -2198100449160878091
+    second: level2_hint_real_34
+  - first:
+      213: 2847019347281570471
+    second: level2_hint_real_35
+  - first:
+      213: -7754387670268263517
+    second: level2_hint_real_36
+  - first:
+      213: 4690131142131139858
+    second: level2_hint_real_37
+  - first:
+      213: -5637455311293763498
+    second: level2_hint_real_38
+  - first:
+      213: 2399087211714234304
+    second: level2_hint_real_39
+  - first:
+      213: 2903430940355186480
+    second: level2_hint_real_40
+  - first:
+      213: 2709600849324336538
+    second: level2_hint_real_41
+  - first:
+      213: 5410932341945604929
+    second: level2_hint_real_42
+  - first:
+      213: 5215860190439624918
+    second: level2_hint_real_43
+  - first:
+      213: 870441661823910929
+    second: level2_hint_real_44
+  - first:
+      213: 5014907582331618519
+    second: level2_hint_real_45
+  - first:
+      213: -2877680185104393724
+    second: level2_hint_real_46
+  - first:
+      213: 7902601671068306542
+    second: level2_hint_real_47
+  - first:
+      213: -8548081389145308022
+    second: level2_hint_real_48
+  - first:
+      213: 4871673619392268587
+    second: level2_hint_real_49
+  - first:
+      213: 3133567130919600826
+    second: level2_hint_real_50
+  - first:
+      213: -3623759744458686827
+    second: level2_hint_real_51
+  - first:
+      213: -1823011120488696811
+    second: level2_hint_real_52
+  - first:
+      213: -850415336072282992
+    second: level2_hint_real_53
+  - first:
+      213: -8402804640558829081
+    second: level2_hint_real_54
+  - first:
+      213: 4186727606999635397
+    second: level2_hint_real_55
+  - first:
+      213: 7432555952646062973
+    second: level2_hint_real_56
+  - first:
+      213: -3477253209386085759
+    second: level2_hint_real_57
+  - first:
+      213: -8317324445961410514
+    second: level2_hint_real_58
+  - first:
+      213: -342250061994295871
+    second: level2_hint_real_59
+  - first:
+      213: 950949020326580257
+    second: level2_hint_real_60
+  - first:
+      213: 6149089681622403030
+    second: level2_hint_real_61
+  - first:
+      213: -8602813029816309053
+    second: level2_hint_real_62
+  - first:
+      213: 2865854894057941819
+    second: level2_hint_real_63
+  - first:
+      213: 6846520157933287832
+    second: level2_hint_real_64
+  - first:
+      213: 2724400490313030822
+    second: level2_hint_real_65
+  - first:
+      213: 4359032332617399019
+    second: level2_hint_real_66
+  - first:
+      213: -3557900615012686669
+    second: level2_hint_real_67
+  - first:
+      213: 2423643492392414649
+    second: level2_hint_real_68
+  - first:
+      213: -5606996611574453245
+    second: level2_hint_real_69
+  - first:
+      213: 7501774648474220237
+    second: level2_hint_real_70
+  - first:
+      213: 2404425007583994994
+    second: level2_hint_real_71
+  - first:
+      213: -239251143935360785
+    second: level2_hint_real_72
+  - first:
+      213: -5291692141633161659
+    second: level2_hint_real_73
+  - first:
+      213: -1640300331105770099
+    second: level2_hint_real_74
+  - first:
+      213: -3643473521809986816
+    second: level2_hint_real_75
+  - first:
+      213: -1283244329424160646
+    second: level2_hint_real_76
+  - first:
+      213: 3046980642811672048
+    second: level2_hint_real_77
+  - first:
+      213: -3091644956398810448
+    second: level2_hint_real_78
+  - first:
+      213: 6261328146318768691
+    second: level2_hint_real_79
+  - first:
+      213: 5514116205092002841
+    second: level2_hint_real_80
+  - first:
+      213: 1068112150353375490
+    second: level2_hint_real_81
+  - first:
+      213: 3393682311537191913
+    second: level2_hint_real_82
+  - first:
+      213: 6720235907811623438
+    second: level2_hint_real_83
+  - first:
+      213: 1372348583000472257
+    second: level2_hint_real_84
+  - first:
+      213: 3069834440791808891
+    second: level2_hint_real_85
+  - first:
+      213: -7187397477747225147
+    second: level2_hint_real_86
+  - first:
+      213: -624202984159060310
+    second: level2_hint_real_87
+  - first:
+      213: 8133813344850918925
+    second: level2_hint_real_88
+  - first:
+      213: -968973483738142103
+    second: level2_hint_real_89
+  - first:
+      213: 6473204795155611985
+    second: level2_hint_real_90
+  - first:
+      213: 6373657151844068983
+    second: level2_hint_real_91
+  - first:
+      213: 2821731902058526530
+    second: level2_hint_real_92
+  - first:
+      213: 7217566220692419673
+    second: level2_hint_real_93
+  - first:
+      213: -3973384093426498379
+    second: level2_hint_real_94
+  - first:
+      213: 4859560612447980759
+    second: level2_hint_real_95
+  - first:
+      213: 6930839324112707766
+    second: level2_hint_real_96
+  - first:
+      213: -1823673364921659998
+    second: level2_hint_real_97
+  - first:
+      213: 2410699355173021105
+    second: level2_hint_real_98
+  - first:
+      213: -5361746568239004963
+    second: level2_hint_real_99
+  - first:
+      213: -1600758489405471705
+    second: level2_hint_real_100
+  - first:
+      213: 1574159714115857943
+    second: level2_hint_real_101
+  - first:
+      213: -5793044297463567538
+    second: level2_hint_real_102
+  - first:
+      213: 1684696587096882060
+    second: level2_hint_real_103
+  - first:
+      213: 2035930321520335260
+    second: level2_hint_real_104
+  - first:
+      213: -8200972660728707503
+    second: level2_hint_real_105
+  - first:
+      213: -4839626406619795117
+    second: level2_hint_real_106
+  - first:
+      213: 3665659558513892924
+    second: level2_hint_real_107
+  - first:
+      213: -1788285380474468685
+    second: level2_hint_real_108
+  - first:
+      213: 4499028365467683866
+    second: level2_hint_real_109
+  - first:
+      213: 644813272849016227
+    second: level2_hint_real_110
+  - first:
+      213: 6020350205457101525
+    second: level2_hint_real_111
+  - first:
+      213: -4904607714348458457
+    second: level2_hint_real_112
+  - first:
+      213: -3771142658094666739
+    second: level2_hint_real_113
+  - first:
+      213: -5483345203550738234
+    second: level2_hint_real_114
+  - first:
+      213: 5094994011238428409
+    second: level2_hint_real_115
+  - first:
+      213: 4299297359521032180
+    second: level2_hint_real_116
+  - first:
+      213: 4178359897576227202
+    second: level2_hint_real_117
+  - first:
+      213: 4369102189709074816
+    second: level2_hint_real_118
+  - first:
+      213: -5175962197137693853
+    second: level2_hint_real_119
+  - first:
+      213: 1189063460049838125
+    second: level2_hint_real_120
+  - first:
+      213: -5734324882203591414
+    second: level2_hint_real_121
+  - first:
+      213: -3130122882867022910
+    second: level2_hint_real_122
+  - first:
+      213: 4094029493168597412
+    second: level2_hint_real_123
+  - first:
+      213: 1914329576104579343
+    second: level2_hint_real_124
+  - first:
+      213: 6187225626917637603
+    second: level2_hint_real_125
+  - first:
+      213: 8444873753684735946
+    second: level2_hint_real_126
+  - first:
+      213: -2661632537569066151
+    second: level2_hint_real_127
+  - first:
+      213: 7171976253387000233
+    second: level2_hint_real_128
+  - first:
+      213: 4826712828954738174
+    second: level2_hint_real_129
+  - first:
+      213: -1250951079197940332
+    second: level2_hint_real_130
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: level2_hint_real_0
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1064
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973d6ca9f03736890800000000000000
+      internalID: -7465997246391725191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_1
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 1059
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b158035a19575a1b0800000000000000
+      internalID: -5645977289436920549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_2
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 1048
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851a42da41f7e3cc0800000000000000
+      internalID: -3729403714635259560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_3
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1040
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf625cdfc58e0dd0800000000000000
+      internalID: -2517928013852414002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_4
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 1052
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb1ebdc887ca5770800000000000000
+      internalID: 8600405828798651314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_5
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1033
+        width: 39
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cfa43951425d820800000000000000
+      internalID: 2942297606640565293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_6
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1019
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50caa63634c4772e0800000000000000
+      internalID: -2128148446594814971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_7
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 1022
+        width: 11
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600364fee86519440800000000000000
+      internalID: 4940825438101843974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_8
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 993
+        width: 10
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46687ac6289c7e860800000000000000
+      internalID: 7559232061570516580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_9
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 986
+        width: 11
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90330eec63c4d2450800000000000000
+      internalID: 6065588071420670729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_10
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 1009
+        width: 10
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1554c5cfbcc5cc8a0800000000000000
+      internalID: -6283545348906662575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_11
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 1019
+        width: 39
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d40e7a0b616c460800000000000000
+      internalID: 7261516397168053612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_12
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 975
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2b6215036ed6660800000000000000
+      internalID: 7380808459524420302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_13
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 963
+        width: 11
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6605bfac153cb510800000000000000
+      internalID: 1566185167741322863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_14
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 974
+        width: 11
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878f403b1ac99c120800000000000000
+      internalID: 2434649291877578872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_15
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 942
+        width: 11
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1272748d357103c60800000000000000
+      internalID: 7795756603856594721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_16
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 925
+        width: 12
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26450054dc8fc3680800000000000000
+      internalID: -8773864413514935198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_17
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 968
+        width: 10
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e547ef8116184390800000000000000
+      internalID: -7833987287126424094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_18
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 926
+        width: 11
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76925bc511d31a4c0800000000000000
+      internalID: -4278071026246145689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_19
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 911
+        width: 11
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81c23839d2056b50800000000000000
+      internalID: 6585673162073227660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_20
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 916
+        width: 12
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787345cf29047fb00800000000000000
+      internalID: 862228853707519879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_21
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 890
+        width: 12
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8ef56c527e01a30800000000000000
+      internalID: 4184098203255171243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_22
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 918
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc75b6b2cf7b5ee0800000000000000
+      internalID: -1271281995536302851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_23
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 905
+        width: 29
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e998df500aa3030800000000000000
+      internalID: 3475266010058694237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_24
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 933
+        width: 12
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ada6ff0ebd669160800000000000000
+      internalID: 7031928531264646567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_25
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 858
+        width: 11
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d646d50ac1e4c610800000000000000
+      internalID: 1640684422067275481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_26
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 869
+        width: 12
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c58cdbf8a4d5fa0800000000000000
+      internalID: -5810405963013268365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_27
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 891
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5e820e191915a90800000000000000
+      internalID: -7326915063038024220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_28
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 890
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98929a35a364dc590800000000000000
+      internalID: -7652382975506962039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_29
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 902
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b6606fcba054cd0800000000000000
+      internalID: -2574639805274625227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_30
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 891
+        width: 58
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a94ceef5d6797e50800000000000000
+      internalID: 6807602973224225186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_31
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 843
+        width: 13
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a30cb9d6686c92b0800000000000000
+      internalID: -5576467447642586203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_32
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 889
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b582da5ad3a243a80800000000000000
+      internalID: -8488112953425581989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_33
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 840
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1209ce5f5bc7dda80800000000000000
+      internalID: -8440453005665595359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_34
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 849
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7a32b9947ce71e0800000000000000
+      internalID: -2198100449160878091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_35
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 859
+        width: 11
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aae16f1305a28720800000000000000
+      internalID: 2847019347281570471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_36
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 869
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3cdf69f71e26490800000000000000
+      internalID: -7754387670268263517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_37
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 809
+        width: 11
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21549b4ac61b61140800000000000000
+      internalID: 4690131142131139858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_38
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 799
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650323d434cb3c1b0800000000000000
+      internalID: -5637455311293763498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_39
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 827
+        width: 30
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7c86fab154b4120800000000000000
+      internalID: 2399087211714234304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_40
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 826
+        width: 43
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fcfb5ae0f0b4820800000000000000
+      internalID: 2903430940355186480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_41
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 827
+        width: 47
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95e21bcd9f6a9520800000000000000
+      internalID: 2709600849324336538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_42
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 751
+        width: 15
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b1751fb4e771b40800000000000000
+      internalID: 5410932341945604929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_43
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 813
+        width: 11
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d051495535726840800000000000000
+      internalID: 5215860190439624918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_44
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 809
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11407b2641e641c00800000000000000
+      internalID: 870441661823910929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_45
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 786
+        width: 10
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d40a4240e7889540800000000000000
+      internalID: 5014907582331618519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_46
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 818
+        width: 12
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a1ca54e1d6018d0800000000000000
+      internalID: -2877680185104393724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_47
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 806
+        width: 10
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c4f6d995eabad60800000000000000
+      internalID: 7902601671068306542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_48
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 740
+        width: 10
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84cdd8244d1f5980800000000000000
+      internalID: -8548081389145308022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_49
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 761
+        width: 52
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2984897859ab9340800000000000000
+      internalID: 4871673619392268587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_50
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 762
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab28d4604baac7b20800000000000000
+      internalID: 3133567130919600826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_51
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 763
+        width: 79
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59efd2046b1d5bdc0800000000000000
+      internalID: -3623759744458686827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_52
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 778
+        width: 12
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5143fad6b0d53b6e0800000000000000
+      internalID: -1823011120488696811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_53
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 762
+        width: 55
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09cfddde1c7b234f0800000000000000
+      internalID: -850415336072282992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_54
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 771
+        width: 10
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1bc7a03bd336b80800000000000000
+      internalID: -8402804640558829081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_55
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 761
+        width: 43
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5d88a839e3a1a30800000000000000
+      internalID: 4186727606999635397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_56
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 763
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d730fa2724eb52760800000000000000
+      internalID: 7432555952646062973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_57
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 762
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182947c11a05ebfc0800000000000000
+      internalID: -3477253209386085759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_58
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 764
+        width: 47
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e282cc4cb7de29c80800000000000000
+      internalID: -8317324445961410514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_59
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 762
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd7976c165104bf0800000000000000
+      internalID: -342250061994295871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_60
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 698
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120521c7813723d00800000000000000
+      internalID: 950949020326580257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_61
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 701
+        width: 38
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d78f157c74f55550800000000000000
+      internalID: 6149089681622403030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_62
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 698
+        width: 52
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca62b8012bac9880800000000000000
+      internalID: -8602813029816309053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_63
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 698
+        width: 59
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b632a97df85c720800000000000000
+      internalID: 2865854894057941819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_64
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 700
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8993a292fc9b30f50800000000000000
+      internalID: 6846520157933287832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_65
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 708
+        width: 10
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac120bbfc30fc520800000000000000
+      internalID: 2724400490313030822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_66
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 541
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea3a16bfc46e7c30800000000000000
+      internalID: 4359032332617399019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_67
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 570
+        width: 57
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b46600cd3ccf9ec0800000000000000
+      internalID: -3557900615012686669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_68
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 538
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bdac325ae282a120800000000000000
+      internalID: 2423643492392414649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_69
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 496
+        width: 11
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c2946f942ff22b0800000000000000
+      internalID: -5606996611574453245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_70
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 476
+        width: 12
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc63653fb48ab1860800000000000000
+      internalID: 7501774648474220237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_71
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 464
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2742c122ecb3e5120800000000000000
+      internalID: 2404425007583994994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_72
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 506
+        width: 57
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe080a92a520eacf0800000000000000
+      internalID: -239251143935360785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_73
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 508
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546ba35a8022096b0800000000000000
+      internalID: -5291692141633161659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_74
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 507
+        width: 48
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d852c7f1a8b7c39e0800000000000000
+      internalID: -1640300331105770099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_75
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 490
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b69f7c228cf6dc0800000000000000
+      internalID: -3643473521809986816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_76
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 449
+        width: 11
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7873a0d410013ee0800000000000000
+      internalID: -1283244329424160646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_77
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 442
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5f74440cc094a20800000000000000
+      internalID: 3046980642811672048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_78
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 421
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba883ada454815d0800000000000000
+      internalID: -3091644956398810448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_79
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 423
+        width: 10
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a3c7f66c4b4e650800000000000000
+      internalID: 6261328146318768691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_80
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 398
+        width: 12
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cdbb63973168c40800000000000000
+      internalID: 5514116205092002841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_81
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 422
+        width: 12
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20177167752b2de00800000000000000
+      internalID: 1068112150353375490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_82
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 346
+        width: 51
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb63b3f418c81f20800000000000000
+      internalID: 3393682311537191913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_83
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 379
+        width: 63
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02cfebe3f2134d50800000000000000
+      internalID: 6720235907811623438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_84
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 326
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1caf0c5e3cf8b0310800000000000000
+      internalID: 1372348583000472257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_85
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 362
+        width: 10
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bd7a2c82e3a9a20800000000000000
+      internalID: 3069834440791808891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_86
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 388
+        width: 10
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd865f031c314c90800000000000000
+      internalID: -7187397477747225147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_87
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 328
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaed57d61b26657f0800000000000000
+      internalID: -624202984159060310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_88
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 332
+        width: 11
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ebb21742c11e070800000000000000
+      internalID: 8133813344850918925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_89
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 378
+        width: 46
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ae30910c38d82f0800000000000000
+      internalID: -968973483738142103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_90
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 378
+        width: 55
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1510b95f67175d950800000000000000
+      internalID: 6473204795155611985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_91
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 378
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e2bc71967c37850800000000000000
+      internalID: 6373657151844068983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_92
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 356
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247f599f63ec82720800000000000000
+      internalID: 2821731902058526530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_93
+      rect:
+        serializedVersion: 2
+        x: 1893
+        y: 377
+        width: 53
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954fa37cc32f92460800000000000000
+      internalID: 7217566220692419673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_94
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 289
+        width: 10
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4402b0834bbd8c0800000000000000
+      internalID: -3973384093426498379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_95
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 314
+        width: 38
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc017541a0a07340800000000000000
+      internalID: 4859560612447980759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_96
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 316
+        width: 57
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0eb05e4a94f2060800000000000000
+      internalID: 6930839324112707766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_97
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 282
+        width: 36
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2adc081acb201b6e0800000000000000
+      internalID: -1823673364921659998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_98
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 299
+        width: 10
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5e9558a46847120800000000000000
+      internalID: 2410699355173021105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_99
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 324
+        width: 10
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2c17867ef3795b0800000000000000
+      internalID: -5361746568239004963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_100
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 287
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724cbc392a6f8c9e0800000000000000
+      internalID: -1600758489405471705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_101
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 277
+        width: 12
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e2b937be988d510800000000000000
+      internalID: 1574159714115857943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_102
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 257
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4be49187e8fa9fa0800000000000000
+      internalID: -5793044297463567538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_103
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 251
+        width: 62
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bf83cbe9e316710800000000000000
+      internalID: 1684696587096882060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_104
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 250
+        width: 13
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c999aa137d3114c10800000000000000
+      internalID: 2035930321520335260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_105
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 288
+        width: 12
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1564390d0da403e80800000000000000
+      internalID: -8200972660728707503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_106
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 197
+        width: 11
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351b3d3bc6136dcb0800000000000000
+      internalID: -4839626406619795117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_107
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 232
+        width: 12
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e5cbc62f90fd230800000000000000
+      internalID: 3665659558513892924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_108
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 245
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b68bc3dbebbe27e0800000000000000
+      internalID: -1788285380474468685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_109
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 236
+        width: 11
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c8b162672cf6e30800000000000000
+      internalID: 4499028365467683866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_110
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 134
+        width: 10
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a56f9a5146d2f800800000000000000
+      internalID: 644813272849016227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_111
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 152
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d278bb5d949c8350800000000000000
+      internalID: 6020350205457101525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_112
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 187
+        width: 31
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e9e9ff4455febb0800000000000000
+      internalID: -4904607714348458457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_113
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 188
+        width: 31
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ce1fa9bb53aabc0800000000000000
+      internalID: -3771142658094666739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_114
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 185
+        width: 40
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c82481e69e37e3b0800000000000000
+      internalID: -5483345203550738234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_115
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 188
+        width: 40
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9feeb9c0f0e05b640800000000000000
+      internalID: 5094994011238428409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_116
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 186
+        width: 10
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7a60a7b2c2aab30800000000000000
+      internalID: 4299297359521032180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_117
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 154
+        width: 56
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281c4ce50348cf930800000000000000
+      internalID: 4178359897576227202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_118
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 186
+        width: 13
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081adf40b4b22ac30800000000000000
+      internalID: 4369102189709074816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_119
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 187
+        width: 11
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363e1cc1ec94b28b0800000000000000
+      internalID: -5175962197137693853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_120
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 74
+        width: 10
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20eaafbae6608010800000000000000
+      internalID: 1189063460049838125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_121
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 118
+        width: 12
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d3291c6e59b60b0800000000000000
+      internalID: -5734324882203591414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_122
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 119
+        width: 10
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3b36772d19f84d0800000000000000
+      internalID: -3130122882867022910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_123
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 122
+        width: 11
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a96948022ae0d830800000000000000
+      internalID: 4094029493168597412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_124
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 71
+        width: 10
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01dcbe5b90119a10800000000000000
+      internalID: 1914329576104579343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_125
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 58
+        width: 33
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed8e952de07dd550800000000000000
+      internalID: 6187225626917637603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_126
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 59
+        width: 38
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7f565afe7323570800000000000000
+      internalID: 8444873753684735946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_127
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 70
+        width: 11
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953039b1f4bff0bd0800000000000000
+      internalID: -2661632537569066151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_128
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 58
+        width: 54
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a94ba8576af78360800000000000000
+      internalID: 7171976253387000233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_129
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 57
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdfaa2bebdebf240800000000000000
+      internalID: 4826712828954738174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2_hint_real_130
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 57
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495e30d0f9ab3aee0800000000000000
+      internalID: -1250951079197940332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      level2_hint_real_0: -7465997246391725191
+      level2_hint_real_1: -5645977289436920549
+      level2_hint_real_10: -6283545348906662575
+      level2_hint_real_100: -1600758489405471705
+      level2_hint_real_101: 1574159714115857943
+      level2_hint_real_102: -5793044297463567538
+      level2_hint_real_103: 1684696587096882060
+      level2_hint_real_104: 2035930321520335260
+      level2_hint_real_105: -8200972660728707503
+      level2_hint_real_106: -4839626406619795117
+      level2_hint_real_107: 3665659558513892924
+      level2_hint_real_108: -1788285380474468685
+      level2_hint_real_109: 4499028365467683866
+      level2_hint_real_11: 7261516397168053612
+      level2_hint_real_110: 644813272849016227
+      level2_hint_real_111: 6020350205457101525
+      level2_hint_real_112: -4904607714348458457
+      level2_hint_real_113: -3771142658094666739
+      level2_hint_real_114: -5483345203550738234
+      level2_hint_real_115: 5094994011238428409
+      level2_hint_real_116: 4299297359521032180
+      level2_hint_real_117: 4178359897576227202
+      level2_hint_real_118: 4369102189709074816
+      level2_hint_real_119: -5175962197137693853
+      level2_hint_real_12: 7380808459524420302
+      level2_hint_real_120: 1189063460049838125
+      level2_hint_real_121: -5734324882203591414
+      level2_hint_real_122: -3130122882867022910
+      level2_hint_real_123: 4094029493168597412
+      level2_hint_real_124: 1914329576104579343
+      level2_hint_real_125: 6187225626917637603
+      level2_hint_real_126: 8444873753684735946
+      level2_hint_real_127: -2661632537569066151
+      level2_hint_real_128: 7171976253387000233
+      level2_hint_real_129: 4826712828954738174
+      level2_hint_real_13: 1566185167741322863
+      level2_hint_real_130: -1250951079197940332
+      level2_hint_real_14: 2434649291877578872
+      level2_hint_real_15: 7795756603856594721
+      level2_hint_real_16: -8773864413514935198
+      level2_hint_real_17: -7833987287126424094
+      level2_hint_real_18: -4278071026246145689
+      level2_hint_real_19: 6585673162073227660
+      level2_hint_real_2: -3729403714635259560
+      level2_hint_real_20: 862228853707519879
+      level2_hint_real_21: 4184098203255171243
+      level2_hint_real_22: -1271281995536302851
+      level2_hint_real_23: 3475266010058694237
+      level2_hint_real_24: 7031928531264646567
+      level2_hint_real_25: 1640684422067275481
+      level2_hint_real_26: -5810405963013268365
+      level2_hint_real_27: -7326915063038024220
+      level2_hint_real_28: -7652382975506962039
+      level2_hint_real_29: -2574639805274625227
+      level2_hint_real_3: -2517928013852414002
+      level2_hint_real_30: 6807602973224225186
+      level2_hint_real_31: -5576467447642586203
+      level2_hint_real_32: -8488112953425581989
+      level2_hint_real_33: -8440453005665595359
+      level2_hint_real_34: -2198100449160878091
+      level2_hint_real_35: 2847019347281570471
+      level2_hint_real_36: -7754387670268263517
+      level2_hint_real_37: 4690131142131139858
+      level2_hint_real_38: -5637455311293763498
+      level2_hint_real_39: 2399087211714234304
+      level2_hint_real_4: 8600405828798651314
+      level2_hint_real_40: 2903430940355186480
+      level2_hint_real_41: 2709600849324336538
+      level2_hint_real_42: 5410932341945604929
+      level2_hint_real_43: 5215860190439624918
+      level2_hint_real_44: 870441661823910929
+      level2_hint_real_45: 5014907582331618519
+      level2_hint_real_46: -2877680185104393724
+      level2_hint_real_47: 7902601671068306542
+      level2_hint_real_48: -8548081389145308022
+      level2_hint_real_49: 4871673619392268587
+      level2_hint_real_5: 2942297606640565293
+      level2_hint_real_50: 3133567130919600826
+      level2_hint_real_51: -3623759744458686827
+      level2_hint_real_52: -1823011120488696811
+      level2_hint_real_53: -850415336072282992
+      level2_hint_real_54: -8402804640558829081
+      level2_hint_real_55: 4186727606999635397
+      level2_hint_real_56: 7432555952646062973
+      level2_hint_real_57: -3477253209386085759
+      level2_hint_real_58: -8317324445961410514
+      level2_hint_real_59: -342250061994295871
+      level2_hint_real_6: -2128148446594814971
+      level2_hint_real_60: 950949020326580257
+      level2_hint_real_61: 6149089681622403030
+      level2_hint_real_62: -8602813029816309053
+      level2_hint_real_63: 2865854894057941819
+      level2_hint_real_64: 6846520157933287832
+      level2_hint_real_65: 2724400490313030822
+      level2_hint_real_66: 4359032332617399019
+      level2_hint_real_67: -3557900615012686669
+      level2_hint_real_68: 2423643492392414649
+      level2_hint_real_69: -5606996611574453245
+      level2_hint_real_7: 4940825438101843974
+      level2_hint_real_70: 7501774648474220237
+      level2_hint_real_71: 2404425007583994994
+      level2_hint_real_72: -239251143935360785
+      level2_hint_real_73: -5291692141633161659
+      level2_hint_real_74: -1640300331105770099
+      level2_hint_real_75: -3643473521809986816
+      level2_hint_real_76: -1283244329424160646
+      level2_hint_real_77: 3046980642811672048
+      level2_hint_real_78: -3091644956398810448
+      level2_hint_real_79: 6261328146318768691
+      level2_hint_real_8: 7559232061570516580
+      level2_hint_real_80: 5514116205092002841
+      level2_hint_real_81: 1068112150353375490
+      level2_hint_real_82: 3393682311537191913
+      level2_hint_real_83: 6720235907811623438
+      level2_hint_real_84: 1372348583000472257
+      level2_hint_real_85: 3069834440791808891
+      level2_hint_real_86: -7187397477747225147
+      level2_hint_real_87: -624202984159060310
+      level2_hint_real_88: 8133813344850918925
+      level2_hint_real_89: -968973483738142103
+      level2_hint_real_9: 6065588071420670729
+      level2_hint_real_90: 6473204795155611985
+      level2_hint_real_91: 6373657151844068983
+      level2_hint_real_92: 2821731902058526530
+      level2_hint_real_93: 7217566220692419673
+      level2_hint_real_94: -3973384093426498379
+      level2_hint_real_95: 4859560612447980759
+      level2_hint_real_96: 6930839324112707766
+      level2_hint_real_97: -1823673364921659998
+      level2_hint_real_98: 2410699355173021105
+      level2_hint_real_99: -5361746568239004963
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
